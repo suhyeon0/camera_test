@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="kr">
+<head>
+    <meta charset="UTF-8">
+    <script src="https://cdn.jsdelivr.net/npm/@mediapipe/face_mesh@0.4.1633559619/face_mesh.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/html2canvas@1.4.1/dist/html2canvas.min.js"></script>
+    <script src="./main.js"></script>
+    <link rel="stylesheet" href="./style.css">
+    <link href="https://cdn.jsdelivr.net/gh/sun-typeface/SUIT@2/fonts/variable/woff2/SUIT-Variable.css" rel="stylesheet">
+    <title>Time Capture</title>
+</head>
+<body>
+    <div class="container">
+        <div class="main-content">
+            <div class="section01">
+                <video id="cameraview"></video>
+                <canvas id="halftone"></canvas>
+                <div id="clock">
+                    <div class="clock-face">
+                        <div class="hand hour"></div>
+                        <div class="hand minute"></div>
+                        <div class="hand second"></div>
+                        <div class="center-dot"></div>
+                    </div>
+                </div>
+                <div id="clock-numbers"></div>
+            </div>
+            <h1 class="title">
+                <span id="title-hours"></span>시의 <input id="name-input" type="text" placeholder="이름" maxlength="10" />
+                <span id="name-mirror" aria-hidden="true"></span>
+            </h1>
+        </div>
+        <div class="bottom-btn"><button id="capture-btn"></button></div>
+        
+    </div>
+    <script>
+        mainInit();
+    </script>
+</body>
+</html>
